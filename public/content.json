@@ -1,0 +1,401 @@
+{
+  "name": "Enix Design",
+  "email": "enixdesign1210@gmail.com",
+  "phone": "+234 706 512 2571",
+  "socials": [
+    {
+      "label": "Youtube",
+      "url": "https://youtube.com/@enixdesignofficial"
+    },
+    {
+      "label": "TikTok",
+      "url": "https://www.tiktok.com/@enixdesign"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/enioluwaabe_official"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "#"
+    }
+  ],
+  "stats": [
+    {
+      "n": 5,
+      "suffix": "+",
+      "label": "Years designing"
+    },
+    {
+      "n": 200,
+      "suffix": "+",
+      "label": "Projects delivered"
+    },
+    {
+      "n": 150,
+      "suffix": "+",
+      "label": "Clients served"
+    }
+  ],
+  "logos": [
+    {
+      "name": "TLP",
+      "img": "static/static/projects/651549915_18056232119491011_270862269013191877_n.webp"
+    },
+    {
+      "name": "RUNSA",
+      "img": "static/static/IMG_7779.webp"
+    },
+    {
+      "name": "Redeemer's University, Ede",
+      "img": "static/static/projects/logo (1).webp"
+    },
+    {
+      "name": "TEDX RUN",
+      "img": "static/static/projects/452861492_877331964423309_3108039947335212036_n.webp"
+    },
+    {
+      "name": "The Growth Room",
+      "img": "static/static/projects/632411760_17847831846682262_7106664242419203086_n.webp"
+    },
+    {
+      "name": "RUC Chapel",
+      "img": "static/static/projects/271914201_326952549313208_508321857482533573_n.webp"
+    }
+  ],
+  "projects": [
+    {
+      "title": "The Law of Preparation",
+      "category": "Brand identity",
+      "year": "2026",
+      "desc": "A complete event branding and design project for The Law of Preparation(TLP), a leadership conference. I served as the Lead Designer, overseeing the visual design of the event's creative materials",
+      "images": [
+        "static/static/projects/tlp/TLP-PROJECT-I.webp",
+        "static/static/projects/tlp/TLP-PROJECT-II.webp",
+        "static/static/projects/tlp/TLP-PROJECT-III.webp",
+        "static/static/projects/tlp/TLP-PROJECT-IV.webp",
+        "static/static/projects/tlp/TLP-PROJECT-V.webp",
+        "static/static/projects/tlp/TLP-PROJECT-VI.webp"
+      ],
+      "placeholders": 5
+    },
+    {
+      "title": "The Growth Room",
+      "category": "Brand identity",
+      "year": "2026",
+      "desc": "The Growth Room is an entrepreneurial platform helping students transform ideas into real business opportunities. I led the complete event branding, creating a cohesive visual identity across digital promotions and physical event materials",
+      "images": [
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 1.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 2.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 3.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 4.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 5.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 6.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 7.webp",
+        "static/static/projects/growthroom/GROWTHROOM PROJECT 8.webp"
+
+      ]
+    },
+    {
+      "title": "TEDxRUN",
+      "category": "Posters",
+      "year": "2026",
+      "desc": "TEDxRUN is an event built around the theme Nexus. I served as the Lead Designer, responsible for developing the complete event visual branding across its various touchpoints.",
+      "images": [
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-1.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-2.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-3.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-4.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-5.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-6.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-7.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-8.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-9.webp",
+        "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-10.webp"
+      ]
+    },
+    {
+      "title": "Enix Design Rebranding",
+      "category": "Brand identity",
+      "year": "2026",
+      "desc": "",
+      "images": [
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding1.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding2.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding3.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding4.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding5.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding6.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding7.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding2.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Rebrand-logo-Black-background.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Rebrand-logo-White-background.webp"
+
+      ]
+    },
+    {
+      "title": "Creative Posters",
+      "category": "Social media",
+      "year": "2026",
+      "desc": "A creative collection",
+      "images": [
+        "static/static/projects/creative-posters/1 (3).webp",
+        "static/static/projects/creative-posters/2 (4).webp",
+        "static/static/projects/creative-posters/3 (3).webp",
+        "static/static/projects/creative-posters/4 (3).webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Athletics-dsgn.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Badminton-dsgn.webp",
+        "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding1.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Basketballl-dsgn.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Football-dsgn.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-TableTennis-dsgn.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Tennis-dsgn.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Tug-of-war-dsgn.webp",
+        "static/static/projects/creative-posters/Convocation-Games-26-Volleyball.webp",
+        "static/static/projects/creative-posters/RUNLAWSS Volleyball Tournament.webp"
+
+      ]
+    }
+  ],
+  "gallery": [
+    
+    {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-34",
+      "img": "static/static/projects/creative-posters/RUNLAWSS Volleyball Tournament.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding2.webp"
+    },
+    
+    {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-34",
+      "img": "static/static/projects/creative-posters/3 (3).webp"
+    },
+    {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-34",
+      "img": "static/static/projects/creative-posters/4 (3).webp"
+    },
+    {
+      "cap": "The Law of Preparation — event identity",
+      "ratio": "r-45",
+      "img": "static/static/projects/tlp/TLP-PROJECT-I.webp"
+    },
+   
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-1.webp"
+    },
+     {
+      "cap": "Creative Series — poster design",
+      "ratio": "r-45",
+      "img": "static/static/projects/creative-posters/1 (3).webp"
+    },
+    {
+      "cap": "Enix Design — visual identity",
+      "ratio": "r-43",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding1.webp"
+    },
+     {
+      "cap": "The Law of Preparation — event identity",
+      "ratio": "r-1",
+      "img": "static/static/projects/tlp/TLP-PROJECT-II.webp"
+    },
+   {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 1.webp"
+    },
+       {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 2.webp"
+    },
+        {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 3.webp"
+    },
+        {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 4.webp"
+    },
+       {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 5.webp"
+    },
+       {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 6.webp"
+    },
+     {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 7.webp"
+    },
+     {
+      "cap": "The Growth Room — brand campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/growthroom/GROWTHROOM PROJECT 8.webp"
+    },
+    {
+      "cap": "Social media campaign",
+      "ratio": "r-1",
+      "img": "static/static/projects/tlp/TLP-PROJECT-V.webp"                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
+    },
+    {
+      "cap": "Packaging concept",
+      "ratio": "r-169",
+      "img": "static/static/projects/tlp/TLP-PROJECT-IV.webp"
+    },
+    {
+      "cap": "Typography experiment",
+      "ratio": "r-34",
+      "img": "static/static/projects/tlp/TLP-PROJECT-VI.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-169",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding1.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding3.webp"
+    },
+    
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding4.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding5.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding6.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding7.webp"
+    },
+    {
+      "cap": "Brand guidelines",
+      "ratio": "r-34",
+      "img": "static/static/projects/enix-rebranding/Enix-Design-Full-Rebranding8.webp"
+    },
+    
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-2.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-3.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-4.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-5.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-6.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-7.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-169",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-8.webp"
+    },
+    {
+      "cap": "TEDxRUN — Nexus poster",
+      "ratio": "r-34",
+      "img": "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-9.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-43",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-Athletics-dsgn.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-43",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-Basketballl-dsgn.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-1",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-TableTennis-dsgn.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-169",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-Volleyball.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-1",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-Tug-of-war-dsgn.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-34",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-Football-dsgn.webp"
+    },
+     {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-1",
+      "img": "static/static/projects/creative-posters/Convocation-Games-26-Badminton-dsgn.webp"
+    },
+    {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-34",
+      "img": "static/static/projects/creative-posters/1 (3).webp"
+    },
+    {
+      "cap": "CONVOCATION GAMES",
+      "ratio": "r-34",
+      "img": "static/static/projects/creative-posters/2 (4).webp"
+    }
+    
+
+    
+
+
+
+
+  ],
+  "brandLogo": "static/static/svg.svg",
+  "portrait": "static/static/projects/tlp/TLP-PROJECT-I.webp",
+  "aboutPortrait": "static/static/enioluwa-portrait.webp",
+  "heroImages": [
+    "static/static/projects/growthroom/GROWTHROOM PROJECT 1.webp",
+    "static/static/projects/tedx-run/TEDx-Designs-PresentationSlide-1.webp"
+  ]
+}

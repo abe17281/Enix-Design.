@@ -1,0 +1,217 @@
+
+<div id="enix-intro" role="status" aria-label="ENIX DESIGN loading">
+  <div class="enix-intro-inner">
+    <img class="enix-intro-logo" src="./static/static/svg.svg" alt="">
+    <div class="enix-intro-name" aria-label="ENIX DESIGN"><span>E</span><span>N</span><span>I</span><span>X</span><span>&nbsp;</span><span>D</span><span>E</span><span>S</span><span>I</span><span>G</span><span>N</span></div>
+    <div class="enix-intro-line" aria-hidden="true"></div>
+  </div>
+</div>
+<a class="skip" href="#about">Skip to content</a>
+<div class="progress" id="progress"></div>
+
+
+<!-- NAV -->
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="logo" href="#home"><img class="brand-logo" id="brandLogo" src="" alt="Enix Design logo"><span id="brandName">Enix Design</span></a>
+  <div class="links">
+    <a href="#home" data-link="home">Home</a>
+    <a href="#about" data-link="about">About</a>
+    <a href="#work" data-link="work">Projects</a>
+    <a href="#services" data-link="services">Services</a>
+    <a href="gallery.html" data-link="gallery">Gallery</a>
+    <a href="#testimonials" data-link="testimonials">Testimonials</a>
+    <a href="#faq" data-link="faq">FAQ</a>
+    <a class="pill" href="#contact" data-link="contact">Contact</a>
+  </div>
+  <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="overlay"><img src="./static/static/image.webp" alt=""></button>
+</nav>
+<div class="overlay" id="overlay">
+  <a href="#home">Home</a><a href="#about">About</a><a href="#work">Projects</a><a href="#services">Services</a><a href="gallery.html">Gallery</a><a href="#testimonials">Testimonials</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
+</div>
+
+<main>
+<!-- HOME -->
+<header class="hero" id="home">
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <div class="hero-copy">
+    <h1 class="hero-title display">
+      <span class="ln"><span>Visuals</span></span>
+      <span class="ln"><span>that stop</span></span>
+      <span class="ln grad"><span>the scroll.</span></span>
+    </h1>
+    <p class="hero-lead hero-in">I design identities, posters and social content for brands that want to be remembered.</p>
+    <div class="cta hero-in">
+      <a class="btn" href="#work" data-magnet>View my work <img class="icon" src="./static/static/assets/arrow-right.svg" alt=""></a>
+      <a class="btn ghost" href="#contact" data-magnet>Let's talk</a>
+    </div>
+  </div>
+
+  <div class="stack" id="stack">
+    <figure class="sc sc1" data-depth="26"><div class="media r-45"><img id="heroWorkOne" src="" alt="Featured design work" fetchpriority="high" decoding="async"></div></figure>
+    <figure class="sc sc2" data-depth="48"><div class="media r-1"><img id="heroWorkTwo" src="" alt="Featured design work" fetchpriority="high" decoding="async"></div></figure>
+    <figure class="sc sc3" data-depth="14"><div class="media r-45"><img id="heroPortrait" src="" alt="Portrait featured on the homepage" decoding="async"></div></figure>
+    <div class="ring" aria-hidden="true"><img src="./static/static/assets/ring-text.svg" alt=""><i><img src="./static/static/assets/arrow-up-right.svg" alt=""></i></div>
+</header>
+
+<!-- MARQUEE: trusted by + disciplines -->
+<section class="band" aria-label="Brands that trust my work">
+  <h2 class="sec-title trust">Brands that trust my work</h2>
+  <div class="m-row" data-dir="-1"><div class="track-m" id="logoTrack"></div></div>
+  <div class="m-row" data-dir="1" data-skew="1"><div class="track-m">
+    <span class="word">Branding</span><span class="word out">Logo design</span><span class="word">Posters</span><span class="word out">Flyers</span><span class="word">Social media</span><span class="word out">Illustration</span>
+  </div></div>
+</section>
+
+<!-- ABOUT -->
+<section class="sec about" id="about" data-nav="about">
+  <h2 class="sec-title">About me</h2>
+  <div class="about-grid">
+    <div class="about-media">
+      <!-- Second personal picture spot -->
+      <figure class="media r-45"><img id="aboutPortrait" src="./static/static/enioluwa-portrait.webp" alt="Portrait of the designer" loading="lazy" decoding="async"></figure>
+      <p class="about-portrait-caption" id="aboutPortraitCaption"></p>
+      <ul class="chips" id="aboutSkillsList" aria-label="Tools"><li>Photoshop</li><li>Illustrator</li><li>InDesign</li><li>Procreate</li></ul>
+    </div>
+    <div>
+      <p class="statement scrub" id="aboutDescription">I'm Enioluwa Abe, a Graphics designer passionate about turning ideas into meaningful visual experiences. I enjoy exploring creative concepts, experimenting with designs and crafting visuals that communicate stories, capture attention and leave a lasting impression.</p>
+      <p class="about-copy"></p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="work" id="work" data-nav="work">
+  <div class="work-pin" id="workPin">
+    <div class="work-head">
+      <h2 class="sec-title">Selected work</h2>
+      <div class="wprog" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="track" id="workTrack"></div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="sec services" id="services" data-nav="services">
+  <h2 class="sec-title">Services</h2>
+  <p class="sec-intro">Design for brands that need to look consistent everywhere people meet them.</p>
+  <div class="sv-grid" id="svGrid">
+    <article class="sv"><div class="sv-art"></div><div><h3>Brand identity</h3><p>Logos, colour and type systems, plus a guideline your team can actually follow.</p><ul class="chips"><li>Logo</li><li>Guidelines</li><li>Stationery</li></ul></div></article>
+    <article class="sv"><div class="sv-art"></div><div><h3>Social media design</h3><p>Campaign kits, carousels and templates that keep a feed looking like one brand.</p><ul class="chips"><li>Posts</li><li>Stories</li><li>Templates</li></ul></div></article>
+    <article class="sv"><div class="sv-art"></div><div><h3>Flyer & Posters </h3><p>Event posters, flyers with a clear reading order.</p><ul class="chips"><li>Posters</li><li>Flyers</li><li>Layout</li></ul></div></article>
+    <article class="sv"><div class="sv-art"></div><div><h3>Presentation Design</h3><p>Presentation designs designed in Photoshop.</p><ul class="chips"><li>Presentations</li><li>Layouts</li><li>Stories</li></ul></div></article>
+  </div>
+</section>
+
+
+
+<!-- GALLERY PAGE LINK -->
+<section class="sec gallery gallery-preview" id="gallery" data-nav="gallery">
+  <h2 class="sec-title">Gallery</h2>
+  <p class="sec-intro">Explore more creative work, experiments and visual details in the full gallery.</p>
+  <div class="gallery-preview-grid" id="galleryPreview"></div>
+  <a class="btn gallery-visit" href="gallery.html">Explore the full gallery <img class="icon" src="./static/static/assets/arrow-right.svg" alt=""></a>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi" id="testimonials" data-nav="testimonials">
+  <h2 class="sec-title">Testimonials</h2>
+  <div class="slider">
+    <div class="viewport" id="viewport">
+      <div class="slides" id="slides">
+  
+        <figure class="slide"><blockquote class="quote">"Enix did an amazing job bringing my ideas to life. The designs were clean, creative and exactly what I had envisioned. Definitely someone I’d love to work with again.”</blockquote>
+          <figcaption class="who"><b>Kehinde Ojo</b></figcaption></figure>
+        <figure class="slide"><blockquote class="quote">"From communication to final delivery, everything was seamless. I was impressed by the attention to detail and the quality of the designs. Highly recommended"</blockquote>
+          <figcaption class="who"><b>RUNSA</b></figcaption></figure>
+        <figure class="slide"><blockquote class="quote">"Working with Enix was a great experience. He understands how to combine colours, typography and creativity to produce something truly outstanding."</blockquote>
+          <figcaption class="who"><b>The Law of Preparation</b></figcaption></figure>
+      </div>
+    </div>
+    <div class="ctrl">
+      <span class="count"><span id="cur">1</span> / <span id="tot">3</span></span>
+      <div class="arrows">
+        <button id="prev" aria-label="Previous testimonial"><img src="./static/static/assets/arrow-left.svg" alt=""></button>
+        <button id="next" aria-label="Next testimonial"><img class="icon" src="./static/static/assets/arrow-right.svg" alt=""></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="sec faq" id="faq" data-nav="faq">
+  <h2 class="sec-title">Frequently Asked Questions</h2>
+  <div class="faq-grid">
+    <div class="faq-side"><p>Something else on your mind? <a href="#contact">Send me a message</a> and I'll reply directly.</p></div>
+    <div id="faqList">
+      <!-- Edit these answers so they match how you really work. -->
+      <div class="acc open"><h3><button class="q" aria-expanded="true" aria-controls="f1">What do you need from me to start?<span class="plus"></span></button></h3>
+        <div class="acc-body" id="f1"><div class="acc-in"><p class="a">A short brief: what the brand does, who it's for, what you need designed and when. Examples you like help a lot, and so do any existing logos or files.</p></div></div></div>
+      <div class="acc"><h3><button class="q" aria-expanded="false" aria-controls="f2">How long does a project take?<span class="plus"></span></button></h3>
+        <div class="acc-body" id="f2"><div class="acc-in"><p class="a">It depends on the scope. A poster or social kit can take days; a full brand identity takes a few weeks. I'll give you a timeline with the quote.</p></div></div></div>
+      <div class="acc"><h3><button class="q" aria-expanded="false" aria-controls="f4">Which files will I receive?<span class="plus"></span></button></h3>
+        <div class="acc-body" id="f4"><div class="acc-in"><p class="a">Print-ready PDFs, web-ready PNG and SVG files, and the editable source files where they are part of the agreement.</p></div></div></div>
+      <div class="acc"><h3><button class="q" aria-expanded="false" aria-controls="f5">Do you work with clients in other countries?<span class="plus"></span></button></h3>
+        <div class="acc-body" id="f5"><div class="acc-in"><p class="a">Yes. Everything is done remotely by email and video call, so location isn't a problem.</p></div></div></div>
+      <div class="acc"><h3><button class="q" aria-expanded="false" aria-controls="f6">How does payment work?<span class="plus"></span></button></h3>
+        <div class="acc-body" id="f6"><div class="acc-in"><p class="a">A deposit starts the project and the balance is due when you approve the final files. The details go in the quote.</p></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="sec contact" id="contact" data-nav="contact">
+  <h2 class="sec-title">Let's work together</h2>
+  <p class="sec-intro contact-intro">Have a project in mind? Tell me a little about it and I'll get back to you.</p>
+  <div class="contact-grid">
+    <form id="form" novalidate>
+      <div class="two">
+        <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required></div>
+        <div class="field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
+      </div>
+      <div class="field"><label id="topicLabel" for="topic">What do you need?</label>
+        <div class="topic-picker">
+          <select id="topic" name="topic"><option>Brand identity</option><option>Social media design</option><option>Flyers & Posters</option><option>Presentation Design</option><option>Something else</option></select>
+          <button class="topic-trigger" id="topicTrigger" type="button" role="combobox" aria-labelledby="topicLabel topicValue" aria-haspopup="listbox" aria-expanded="false" aria-controls="topicOptions" hidden>
+            <span id="topicValue"></span><span class="topic-chevron" aria-hidden="true"></span>
+          </button>
+          <div class="topic-options" id="topicOptions" role="listbox" aria-labelledby="topicLabel" hidden></div>
+        </div>
+      </div>
+      <div class="field"><label for="message">Tell me about the project</label><textarea id="message" name="message" required></textarea></div>
+      <div><button class="btn" type="submit" data-magnet>Send message <img class="icon" src="assets/arrow-right.svg" alt=""></button></div>
+      <p class="form-note" id="note" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="foot-top">
+    <p class="foot-lead">Design that makes people look twice.</p>
+    <div><h4>Pages</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#work">Projects</a></li><li><a href="#services">Services</a></li><li><a href="gallery.html">Gallery</a></li></ul></div>
+    <div><h4>Elsewhere</h4><ul id="footSocial"></ul></div>
+    <div><h4>Say hello</h4><ul><li><a id="footMail" href="#"><span data-bind="email"></span></a></li><li><a id="footTel" href="#"><span data-bind="phone"></span></a></li></ul></div>
+  </div>
+  <img class="foot-brand-logo" id="footBrandLogo" src="static/static/svg.svg" alt="Enix Design logo">
+  <span class="foot-word" id="footWord" aria-hidden="true" data-bind="name">Enix Design</span>
+  <div class="foot-bar"><span>&copy; <span id="year">2026</span> <span data-bind="name"></span>. All rights reserved.</span></div>
+</footer>
+
+<!-- Lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+  <button class="lb-btn lb-x" id="lbX" aria-label="Close image"><img src="./static/static/projects/x-lg.svg" alt=""></button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous">Previous</button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next">Next</button>
+  <div id="lbStage"></div>
+  <div class="lb-info"><b id="lbTitle"></b><span id="lbDesc"></span><small id="lbCount"></small></div>
+  <div class="lb-thumbs" id="lbThumbs"></div>
+</div>
+
+
+
+
+
+
+
